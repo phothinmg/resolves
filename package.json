@@ -1,0 +1,47 @@
+{
+  "name": "@phothinmaung/resolves",
+  "version": "1.0.0",
+  "description": "Run a list of functions in series, concurrently, or allSettled.",
+  "type": "module",
+  "main": "lib/index.cjs",
+  "module": "lib/index.mjs",
+  "types": "lib/index.d.cts",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./lib/index.d.cts",
+        "default": "./lib/index.cjs"
+      },
+      "import": {
+        "types": "./lib/index.d.mts",
+        "default": "./lib/index.mjs"
+      }
+    }
+  },
+  "keywords": [
+    "Promise",
+    "resolved"
+  ],
+  "author": {
+    "name": "Pho Thin Mg",
+    "email": "phothinmg@disroot.org",
+    "url": "https://phothinmg.github.io/"
+  },
+  "license": "ISC",
+  "files": [
+    "lib",
+    "LICENSE",
+    "README.md",
+    "package.json"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "url": "git+https://github.com/phothinmg/risolt.git",
+    "type": "git"
+  },
+  "bugs": {
+    "url": "https://github.com/phothinmg/risolt/issues"
+  }
+}
