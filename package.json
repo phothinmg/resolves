@@ -38,10 +38,10 @@
     "access": "public"
   },
   "repository": {
-    "url": "git+https://github.com/phothinmg/risolt.git",
+    "url": "git+https://github.com/phothinmg/resolves.git",
     "type": "git"
   },
   "bugs": {
-    "url": "https://github.com/phothinmg/risolt/issues"
+    "url": "https://github.com/phothinmg/resolves/issues"
   }
 }
